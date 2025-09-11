@@ -1,5 +1,5 @@
 ## Hi I'm Kubra OZKAN 👋
-I'm a Platform Product Analyst Developer experienced in data analysis, template design, and process automation. Skilled in SQL, Python, HTML, Excel,and structured reporting. Passionate about transforming requirements into scalable, data-driven solutions and exploring AI/GenAI use cases.
+I'm a data-driven developer with a passion for analyzing platform data, building automation systems, and optimizing no-code solutions. I thrive on transforming complex requirements into scalable, data-driven products and exploring innovative AI/GenAI use cases.
 
 ---
 ## 🛠️ Tech Stack & Skills
