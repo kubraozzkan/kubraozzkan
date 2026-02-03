@@ -1,0 +1,96 @@
+<table style="width: 100%;  font-family: Segoe UI, sans-serif; font-size: 13px; border-collapse: collapse; color: #333; border: 1px solid #ddd; margin: auto;">
+    <tr>
+        <td colspan="5" style="background-color: #FFD600; color: #000; font-weight: bold; text-align: center; padding: 15px; font-size: 18px; border-bottom: 3px solid #333;">
+            FATURA FORMU
+        </td>
+    </tr>
+  <tr><td></td></tr>
+  
+  <tr>
+      <td style="width: 25%; font-weight: bold; padding: 8px; border-bottom: 1px solid #eee;">Form Düzenleme Tarihi:</td>
+      <td style="width: 25%; padding: 8px; border-bottom: 1px solid #eee;">19.12.2025</td>
+      <td colspan="3" style="border-bottom: 1px solid #eee;"></td>
+  </tr>
+  <tr>
+      <td style="font-weight: bold; padding: 8px; border-bottom: 1px solid #eee;">Formu Düzenleyen:</td>
+      <td style="padding: 8px; border-bottom: 1px solid #eee;">ECEHAN ÖZEL</td>
+      <td colspan="3" style="border-bottom: 1px solid #eee;"></td>
+  </tr>
+  
+  <tr><td></td></tr>
+  
+  <tr>
+      <td style="background-color: #f9f9f9; font-weight: bold; padding: 8px; border: 1px solid #ddd;">Fatura Kesilecek Şirket</td>
+      <td colspan="4" style="padding: 8px; border: 1px solid #ddd; font-weight: bold;">ŞİRKET</td>
+  </tr>
+  <tr>
+      <td style="background-color: #f9f9f9; font-weight: bold; padding: 8px; border: 1px solid #ddd;">Marka:</td>
+      <td colspan="4" style="padding: 8px; border: 1px solid #ddd;">MARKA</td>
+  </tr>
+  <tr>
+      <td style="background-color: #f9f9f9; font-weight: bold; padding: 8px; border: 1px solid #ddd;">Proje Kodu:</td>
+      <td colspan="4" style="padding: 8px; border: 1px solid #ddd; color: #d32f2f; font-family: monospace;">KOD</td>
+  </tr>
+  <tr>
+      <td style="background-color: #f9f9f9; font-weight: bold; padding: 8px; border: 1px solid #ddd;">Fatura Açıklaması:</td>
+      <td colspan="4" style="padding: 8px; border: 1px solid #ddd;">AÇIKLAMA</td>
+  </tr>
+  <tr>
+      <td style="background-color: #f9f9f9; font-weight: bold; padding: 8px; border: 1px solid #ddd;">PO:</td>
+      <td colspan="4" style="padding: 8px; border: 1px solid #ddd; font-weight: bold;">17290279</td>
+  </tr>
+  
+  <tr><td></td></tr>
+  
+  <tr>
+      <td colspan="5" style="font-weight: bold; padding: 5px; color: #555; border-left: 4px solid #FFD600; margin-bottom: 5px;">FATURA BİLGİLERİ</td>
+  </tr>
+  <tr>
+      <td style="font-weight: bold; border: 1px solid #ddd; padding: 8px;">Fatura Tutarı :</td>
+      <td style="border: 1px solid #ddd; padding: 8px; text-align: right;">100.559,00 ₺</td>
+      <td colspan="3" style="background-color: #fcfcfc;"></td>
+  </tr>
+  <tr>
+      <td style="font-weight: bold; border: 1px solid #ddd; padding: 8px;">KDV (%20):</td>
+      <td style="border: 1px solid #ddd; padding: 8px; text-align: right;">20.111,80 ₺</td>
+      <td colspan="3" style="background-color: #fcfcfc;"></td>
+  </tr>
+  <tr style="background-color: #eee;">
+      <td style="font-weight: bold; border: 1px solid #ddd; padding: 8px; font-size: 14px;">TOPLAM:</td>
+      <td style="border: 1px solid #ddd; padding: 8px; text-align: right; font-weight: bold; font-size: 14px;">120.670,80 ₺</td>
+      <td colspan="3"></td>
+  </tr>
+  
+  <tr><td></td></tr>
+  
+  <tr>
+      <td colspan="5" style="font-weight: bold; padding: 5px; color: #555; border-left: 4px solid #333;">TEDARİKÇİ BİLGİLERİ</td>
+  </tr>
+  <tr style="background-color: #333; color: #fff; text-align: center;">
+      <td style="padding: 10px; border: 1px solid #333;">Tedarikçi İsmi</td>
+      <td style="padding: 10px; border: 1px solid #333;">Ödeme Tutarı</td>
+      <td style="padding: 10px; border: 1px solid #333;">Ödeme Durumu</td>
+      <td style="padding: 10px; border: 1px solid #333;">Vade</td>
+      <td style="padding: 10px; border: 1px solid #333;">Fatura</td>
+  </tr>
+  <tr>
+      <td style="border: 1px solid #ddd; padding: 12px;">-</td>
+      <td style="border: 1px solid #ddd; padding: 12px; text-align: right;">0,00 ₺</td>
+      <td style="border: 1px solid #ddd; padding: 12px; text-align: center;">-</td>
+      <td style="border: 1px solid #ddd; padding: 12px; text-align: center;">-</td>
+      <td style="border: 1px solid #ddd; padding: 12px; text-align: center;">-</td>
+  </tr>
+  
+  <tr><td></td></tr>
+  
+  <tr>
+      <td style="font-weight: bold; border: 1px solid #ddd; padding: 10px; background-color: #f9f9f9;">TOPLAM MALİYET</td>
+      <td style="border: 1px solid #ddd; padding: 10px; text-align: right;">0,00 ₺</td>
+      <td colspan="3"></td>
+  </tr>
+  <tr>
+      <td style="font-weight: bold; border: 1px solid #ddd; padding: 15px; background-color: #f9f9f9; font-size: 15px;">TOPLAM KAR</td>
+      <td style="border: 2px solid #333; padding: 15px; background-color: #FFEB3B; font-weight: bold; text-align: right; font-size: 16px;">100.559,00 ₺</td>
+      <td colspan="3" style="border-bottom: 1px solid #ddd;"></td>
+  </tr>
+</table>
